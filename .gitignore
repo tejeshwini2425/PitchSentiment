@@ -1,0 +1,7 @@
+# Raw data - large file, download from Kaggle instead 
+archive/ 
+ 
+# Python cache 
+__pycache__/ 
+*.pyc 
+.ipynb_checkpoints/
